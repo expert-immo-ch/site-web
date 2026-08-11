@@ -1,43 +1,36 @@
-# Refonte — expert-immo.ch — **variante claire**
+# Refonte — expert-immo.ch
 
-Maquette statique (HTML/CSS/JS, aucune dépendance de build) pour
-**Analyses & Développements Immobiliers Sàrl**, en thème clair.
+Site statique (HTML/CSS/JS, aucune dépendance de build) pour
+**Analyses & Développements Immobiliers Sàrl**, Carouge.
 
-Version jumelle de `~/expert-immo-refonte` (thème sombre, déployée sur
-https://expert-immo-refonte.vercel.app). **Exactement les mêmes sections, la même
-structure et le même contenu** — seul l'habillage change. Ce dossier n'est lié à
-aucun projet Vercel : un `vercel deploy` ici créerait un nouveau projet, sans
-toucher à la prod existante.
+Remplace l'ancien site Joomla. **Thème clair**, retenu par le bureau.
+
+Pour prendre le projet en main, commence par [ONBOARDING.md](ONBOARDING.md) :
+il explique comment modifier et publier le site sans connaître le code.
 
 ## Lancer
 
 ```bash
-cd ~/expert-immo-refonte-clair
-python3 -m http.server 8902
-# http://localhost:8902
+python3 -m http.server 8899
+# http://localhost:8899
 ```
 
-## Ce qui diffère de la version sombre
+Hébergement : n'importe quel serveur statique (Infomaniak, Vercel, Netlify,
+Cloudflare Pages, GitHub Pages). Le `.htaccess` est prêt pour Apache/Infomaniak,
+le `vercel.json` pour Vercel — les deux portent le même jeu de redirections.
 
-3 fichiers seulement (`assets/css/main.css`, `contact.html`, `realisations.html`) ;
-les 6 autres pages et le JS sont **identiques au bit près**.
+## La palette
 
-- **Palette** : fond blanc cassé chaud `#f5f4f0`, texte `#101113`, accent orange
-  assombri `#a86c0c` (contraste AA sur fond clair — l'orange `#e0a33e` du logo
-  n'était pas lisible en petit texte sur du blanc)
-- **3 tokens sémantiques ajoutés** (`--on-invert`, `--tint`, `--scrim`) : ce sont
-  les seuls points de bascule entre les deux thèmes, toutes les valeurs sombres
-  codées en dur ont été remplacées par ces variables
-- **Images** : les filtres qui assombrissaient (`brightness(0.5→0.9)`) deviennent
-  des filtres qui éclaircissent et désaturent ; les dégradés de légende passent
-  du noir au blanc cassé
-- **Voile du hero** : scrim clair au lieu de sombre, titre en noir
-- **Logos d'associations** : posés sur une pastille blanche (les fonds blancs
-  hétérogènes des JPEG d'origine ressortaient mal en blend sur fond clair)
-- **Plan d'accès** : carte OSM sans inversion
-- **Indicateurs** : vert/rouge des tendances assombris pour rester lisibles
+Tout se règle dans le bloc `:root` en haut de `assets/css/main.css` :
 
-Hébergement : n'importe quel serveur statique (Infomaniak, Netlify, Cloudflare Pages, GitHub Pages).
+- fond blanc cassé chaud `#f5f4f0`, texte `#101113`
+- accent `#a86c0c` — l'orange du logo, assombri pour rester lisible en petit
+  texte sur fond clair (l'original `#e0a33e` ne passait pas le contraste AA)
+- trois tokens sémantiques (`--on-invert`, `--tint`, `--scrim`) centralisent les
+  valeurs qui dépendent du thème
+
+Une variante sombre avait été présentée lors de la conception ; elle n'est plus
+maintenue.
 
 ## Pages
 
@@ -92,8 +85,9 @@ Repris du site actuel (`assets/img/`) :
 - 2 visuels d'articles
 - PDF grille des prix 2025, chiffrier DCF (PDF + Excel)
 
-Le logo est reconstruit en SVG inline (marque circulaire bleu/orange + wordmark blanc) pour
-rester lisible sur fond noir ; le PNG d'origine est conservé dans `assets/img/logo.png`.
+Le logo est reconstruit en SVG inline (marque circulaire bleu/orange + wordmark en
+couleur de texte, donc adapté au thème) ; le PNG d'origine est conservé dans
+`assets/img/logo.png`.
 
 ## Technique
 
