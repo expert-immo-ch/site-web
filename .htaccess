@@ -1,0 +1,139 @@
+# =============================================================================
+# Analyses & Développements Immobiliers Sàrl — site statique
+# Hébergement Infomaniak (Apache, serveur mutualisé h2web42)
+#
+# Ce fichier ne touche NI au DNS, NI aux enregistrements MX :
+# la messagerie @expert-immo.ch n'est pas concernée par le déploiement.
+#
+# Il remplace le .htaccess de Joomla.
+# =============================================================================
+
+Options -MultiViews -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+
+# -----------------------------------------------------------------------------
+# 1. Canonique : HTTPS + www  (comportement identique à l'ancien site)
+# -----------------------------------------------------------------------------
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://www.expert-immo.ch%{REQUEST_URI} [R=301,L]
+
+RewriteCond %{HTTP_HOST} !^www\.expert-immo\.ch$ [NC]
+RewriteRule ^ https://www.expert-immo.ch%{REQUEST_URI} [R=301,L]
+
+# -----------------------------------------------------------------------------
+# 2. Redirections des anciennes URL Joomla
+#    Les pages de premier niveau (/identite, /services, /outils, /publications,
+#    /contact, /mentions-legales) sont conservées à l'identique : elles
+#    correspondent déjà aux nouveaux fichiers, aucune redirection n'est utile.
+#    Seules les sous-pages, supprimées au profit d'ancres, sont redirigées.
+# -----------------------------------------------------------------------------
+
+# --- Identité : les fiches individuelles deviennent des ancres --------------
+RewriteRule ^identite/curriculum-vitae/?$   /identite#equipe      [R=301,L,NE]
+RewriteRule ^identite/francois-hiltbrand/?$ /identite#hiltbrand   [R=301,L,NE]
+RewriteRule ^identite/gary-bennaim/?$       /identite#bennaim     [R=301,L,NE]
+RewriteRule ^identite/mylene-tonnerre/?$    /identite#tonnerre    [R=301,L,NE]
+RewriteRule ^identite/chokri-kamel/?$       /identite#kamel       [R=301,L,NE]
+RewriteRule ^identite/camille-swinnen/?$    /identite#swinnen     [R=301,L,NE]
+RewriteRule ^identite/ibraheem-dutoit/?$    /identite#dutoit      [R=301,L,NE]
+RewriteRule ^identite/chloe-flainville/?$   /identite#flainville  [R=301,L,NE]
+RewriteRule ^identite/fabrice-strobino/?$   /identite#strobino    [R=301,L,NE]
+RewriteRule ^identite/.+$                   /identite             [R=301,L]
+
+# --- Services ---------------------------------------------------------------
+RewriteRule ^services/expertises/?$    /services#expertises    [R=301,L,NE]
+RewriteRule ^services/valorisation/?$  /services#valorisation  [R=301,L,NE]
+RewriteRule ^services/pilotage/?$      /services#amo           [R=301,L,NE]
+RewriteRule ^services/architecture/?$  /services#architecture  [R=301,L,NE]
+RewriteRule ^services/.+$              /services               [R=301,L]
+
+# --- Outils -----------------------------------------------------------------
+RewriteRule ^outils/prix-terrain/?$                    /outils#prix-terrain   [R=301,L,NE]
+RewriteRule ^outils/prix-dynamiques/?$                 /outils#dynamiques     [R=301,L,NE]
+RewriteRule ^outils/indicateurs-(semestriels|trimestriels)(/archives)?/?$ /outils#indicateurs [R=301,L,NE]
+RewriteRule ^outils/methodologie/?$                    /outils#methodologie   [R=301,L,NE]
+RewriteRule ^outils/conferences/?$                     /publications#conferences [R=301,L,NE]
+RewriteRule ^outils/references-bibliographiques/?$     /outils                [R=301,L]
+RewriteRule ^outils/.+$                                /outils                [R=301,L]
+
+# --- Photos : la rubrique devient « Réalisations » --------------------------
+RewriteRule ^photos/?$   /realisations  [R=301,L]
+RewriteRule ^photos/.+$  /realisations  [R=301,L]
+
+# --- Publications : les articles ne sont pas encore migrés ------------------
+#     À affiner en redirections article par article une fois les corps repris.
+RewriteRule ^publications/.+$  /publications  [R=301,L]
+
+# --- Contact ----------------------------------------------------------------
+RewriteRule ^contact/google-map/?$  /contact  [R=301,L]
+RewriteRule ^contact/plan-site/?$   /         [R=301,L]
+RewriteRule ^contact/.+$            /contact  [R=301,L]
+
+# --- Documents déplacés dans /assets ----------------------------------------
+RewriteRule ^images/pdf/prix2025\.pdf$   /assets/pdf/prix2025.pdf     [R=301,L]
+RewriteRule ^pdf/Chiffrier_DCF\.pdf$     /assets/pdf/Chiffrier_DCF.pdf [R=301,L]
+RewriteRule ^excel/ChiffrierDCF\.xls$    /assets/pdf/ChiffrierDCF.xls  [R=301,L]
+
+# --- Reliquats Joomla -------------------------------------------------------
+RewriteRule ^index\.php$        /  [R=301,L]
+RewriteRule ^administrator/?$   /  [R=301,L]
+RewriteRule ^component/.+$      /  [R=301,L]
+
+# -----------------------------------------------------------------------------
+# 3. URL sans extension
+#    /services.html renvoie 301 vers /services, puis /services sert le fichier.
+#    L'ordre est important : la redirection externe d'abord (elle se base sur la
+#    requête littérale), la réécriture interne ensuite.
+# -----------------------------------------------------------------------------
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+# -----------------------------------------------------------------------------
+# 4. Compression
+# -----------------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# -----------------------------------------------------------------------------
+# 5. Cache
+#    Les fichiers de /assets sont figés : un an. Le HTML n'est jamais mis en
+#    cache durablement, pour qu'une mise à jour soit visible immédiatement.
+# -----------------------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg        "access plus 1 year"
+  ExpiresByType image/png         "access plus 1 year"
+  ExpiresByType image/svg+xml     "access plus 1 year"
+  ExpiresByType text/css          "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType application/pdf   "access plus 1 month"
+  ExpiresByType text/html         "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|svg|css|js|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# -----------------------------------------------------------------------------
+# 6. Encodage
+# -----------------------------------------------------------------------------
+AddDefaultCharset UTF-8
+AddType application/pdf .pdf
+AddType application/vnd.ms-excel .xls

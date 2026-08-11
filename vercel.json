@@ -1,0 +1,64 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/identite/curriculum-vitae", "destination": "/identite#equipe", "permanent": true },
+    { "source": "/identite/francois-hiltbrand", "destination": "/identite#hiltbrand", "permanent": true },
+    { "source": "/identite/gary-bennaim", "destination": "/identite#bennaim", "permanent": true },
+    { "source": "/identite/mylene-tonnerre", "destination": "/identite#tonnerre", "permanent": true },
+    { "source": "/identite/chokri-kamel", "destination": "/identite#kamel", "permanent": true },
+    { "source": "/identite/camille-swinnen", "destination": "/identite#swinnen", "permanent": true },
+    { "source": "/identite/ibraheem-dutoit", "destination": "/identite#dutoit", "permanent": true },
+    { "source": "/identite/chloe-flainville", "destination": "/identite#flainville", "permanent": true },
+    { "source": "/identite/fabrice-strobino", "destination": "/identite#strobino", "permanent": true },
+    { "source": "/identite/:path+", "destination": "/identite", "permanent": true },
+
+    { "source": "/services/expertises", "destination": "/services#expertises", "permanent": true },
+    { "source": "/services/valorisation", "destination": "/services#valorisation", "permanent": true },
+    { "source": "/services/pilotage", "destination": "/services#amo", "permanent": true },
+    { "source": "/services/architecture", "destination": "/services#architecture", "permanent": true },
+    { "source": "/services/:path+", "destination": "/services", "permanent": true },
+
+    { "source": "/outils/prix-terrain", "destination": "/outils#prix-terrain", "permanent": true },
+    { "source": "/outils/prix-dynamiques", "destination": "/outils#dynamiques", "permanent": true },
+    { "source": "/outils/indicateurs-semestriels/archives", "destination": "/outils#indicateurs", "permanent": true },
+    { "source": "/outils/indicateurs-semestriels", "destination": "/outils#indicateurs", "permanent": true },
+    { "source": "/outils/indicateurs-trimestriels", "destination": "/outils#indicateurs", "permanent": true },
+    { "source": "/outils/methodologie", "destination": "/outils#methodologie", "permanent": true },
+    { "source": "/outils/conferences", "destination": "/publications#conferences", "permanent": true },
+    { "source": "/outils/:path+", "destination": "/outils", "permanent": true },
+
+    { "source": "/photos", "destination": "/realisations", "permanent": true },
+    { "source": "/photos/:path+", "destination": "/realisations", "permanent": true },
+
+    { "source": "/publications/:path+", "destination": "/publications", "permanent": true },
+
+    { "source": "/contact/google-map", "destination": "/contact", "permanent": true },
+    { "source": "/contact/plan-site", "destination": "/", "permanent": true },
+    { "source": "/contact/:path+", "destination": "/contact", "permanent": true },
+
+    { "source": "/images/pdf/prix2025.pdf", "destination": "/assets/pdf/prix2025.pdf", "permanent": true },
+    { "source": "/pdf/Chiffrier_DCF.pdf", "destination": "/assets/pdf/Chiffrier_DCF.pdf", "permanent": true },
+    { "source": "/excel/ChiffrierDCF.xls", "destination": "/assets/pdf/ChiffrierDCF.xls", "permanent": true },
+
+    { "source": "/index.php", "destination": "/", "permanent": true },
+    { "source": "/administrator", "destination": "/", "permanent": true },
+    { "source": "/component/:path+", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}

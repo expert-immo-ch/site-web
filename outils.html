@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils : prix des terrains, indicateurs, méthodologie | Analyses &amp; Développements Immobiliers</title>
+<meta name="description" content="Grille des prix indicatifs des terrains en zone villas 2025 (Genève et district de Nyon), indicateurs semestriels du prix des logements, évolution des prix depuis 2001 et méthodologie d'expertise.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Inter:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  .legend { display:grid; gap:.55rem; margin-top:1.6rem; }
+  .legend div { display:flex; align-items:center; gap:.9rem; font-size:.82rem; color:var(--muted); }
+  .legend svg { flex:none; }
+  .agencies { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:.5rem 2rem; margin-top:1.4rem; }
+  .agencies a { font-size:.88rem; color:var(--text-dim); border-bottom:1px solid transparent; transition:color .3s, border-color .3s; }
+  .agencies a:hover { color:var(--accent); border-bottom-color:var(--accent); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="logo" href="index.html" aria-label="Analyses &amp; Développements Immobiliers — accueil">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4a16 16 0 1 0 0 32" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M20 11a9 9 0 1 0 0 18" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M20 36a16 16 0 0 0 0-32" fill="none" stroke="#e0a33e" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      <span class="logo__text">Analyses &amp;<br>Développements<span>Immobiliers Sàrl</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="identite.html">Identité</a>
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="outils.html" aria-current="page">Outils</a>
+      <a href="publications.html">Publications</a>
+    </nav>
+    <div class="header__cta">
+      <a class="btn" href="contact.html">Nous contacter</a>
+      <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menu">
+    <ul class="menu__list">
+      <li><a href="index.html"><span class="idx">01</span> Accueil</a></li>
+      <li><a href="identite.html"><span class="idx">02</span> Identité</a></li>
+      <li><a href="services.html"><span class="idx">03</span> Services</a></li>
+      <li><a href="realisations.html"><span class="idx">04</span> Réalisations</a></li>
+      <li><a href="outils.html"><span class="idx">05</span> Outils</a></li>
+      <li><a href="publications.html"><span class="idx">06</span> Publications</a></li>
+      <li><a href="contact.html"><span class="idx">07</span> Contact</a></li>
+    </ul>
+  </nav>
+  <div class="menu__foot">
+    <span>Rue de la Tannerie 4Bis — 1227 Carouge</span>
+    <a href="tel:+41223078800">+41 22 307 88 00</a>
+    <a href="mailto:info@expert-immo.ch">info@expert-immo.ch</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="phero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Accueil</a> <span>/</span> <span>Outils</span></p>
+      <h1 class="t-hero"><span class="line-mask"><span>Outils</span></span></h1>
+      <p class="phero__lead lead" data-rise style="--d:.25s">
+        Nos indicateurs de marché, publiés en accès libre : grille annuelle des prix des terrains
+        en zone villas, indicateurs semestriels du prix des logements, historique depuis 2001
+        et méthodologie d'expertise.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== PRIX TERRAIN ===== -->
+  <section class="section" id="prix-terrain">
+    <div class="wrap grid-2">
+      <div>
+        <p class="eyebrow" data-rise>Grille annuelle</p>
+        <h2 class="t-xl" data-rise style="--d:.08s">
+          <span class="line-mask"><span>Prix indicatifs</span></span>
+          <span class="line-mask"><span>zone villas 2025</span></span>
+        </h2>
+        <p class="lead mt-2" data-rise style="--d:.2s">
+          Notre édition annuelle de la grille de prix, pour les terrains en zone villa
+          (canton de Genève et district de Nyon), est élaborée depuis 2001 à l'aide de
+          plusieurs acteurs importants de l'immobilier romand.
+        </p>
+        <div class="cta__actions mt-4" data-rise style="--d:.28s">
+          <a class="btn btn--solid" href="assets/pdf/prix2025.pdf" target="_blank" rel="noopener">
+            Télécharger le PDF 2025
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M7 1v9M3 7l4 4 4-4M1 13h12"/></svg>
+          </a>
+          <a class="btn" href="#dynamiques">Historique depuis 2001</a>
+        </div>
+      </div>
+
+      <div class="prose" data-rise style="--d:.15s">
+        <h3>Avertissement</h3>
+        <p>Nous essayons d'être complets, mais nos observations sont parfois limitées pour certains
+           secteurs ; les prix sont indicatifs et n'engagent pas les rédacteurs de ce document.</p>
+        <p>Notre approche est basée sur la partie « valorisée » d'un terrain pour la villa individuelle,
+           avec un indice d'utilisation du sol de 0,25 — les zones protégées des rives du Lac, de même
+           que certaines zones vaudoises, ont un indice de 0,20, voire 0,22.</p>
+        <p>Les valeurs retenues s'entendent pour des parcelles libres de toute contrainte (notamment
+           servitudes, bruit, restrictions légales, pollution). Elles s'entendent pour des prix moyens,
+           toute parcelle devant être appréciée pour ses spécificités intrinsèques.</p>
+
+        <h3>Remarques générales</h3>
+        <ul>
+          <li>Le présent indicateur est une appréciation effectuée en collaboration avec une palette de courtiers actifs dans les régions ciblées.</li>
+          <li>La fourchette indicative de valeurs correspond au prix par mètre carré d'un terrain en zone 5 (villa), valorisé, utilisant la totalité des droits à bâtir, un indice d'utilisation du sol de 0,25 et avec une construction, réalisée ou potentielle, judicieusement disposée.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap mt-4">
+      <p class="eyebrow" data-rise>Nous remercions pour leur précieuse collaboration</p>
+      <div class="agencies" data-rise style="--d:.1s">
+        <a href="http://www.bauma-immobilier.ch" target="_blank" rel="noopener">Bauma Immobilier</a>
+        <a href="https://gaechnerimmobilier.ch" target="_blank" rel="noopener">Gaechner Immobilier</a>
+        <a href="https://lakegenevaprestige.ch" target="_blank" rel="noopener">Lake Geneva Prestige</a>
+        <a href="http://www.leonard-properties.ch" target="_blank" rel="noopener">Leonard Properties</a>
+        <a href="https://www.moservernet.ch" target="_blank" rel="noopener">Moser Vernet &amp; Cie</a>
+        <a href="http://www.naef.ch" target="_blank" rel="noopener">Naef Immobilier</a>
+        <a href="https://www.gpaley.ch" target="_blank" rel="noopener">G. Paley &amp; Fils</a>
+        <a href="https://www.praemium.ch/fr" target="_blank" rel="noopener">Praemium Immobilier</a>
+        <a href="https://privalia.ch/fr/accueil/" target="_blank" rel="noopener">Privalia Immobilier</a>
+        <a href="http://www.regie-schmid.ch" target="_blank" rel="noopener">Régie Schmid SA</a>
+        <a href="http://www.stoffelimmo.ch" target="_blank" rel="noopener">Stoffel Immobilier</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDICATEURS SEMESTRIELS ===== -->
+  <section class="section section--alt" id="indicateurs">
+    <div class="wrap">
+      <p class="eyebrow" data-rise>Indicateurs semestriels 2025 / 1</p>
+      <h2 class="t-xl" data-rise style="--d:.08s">
+        <span class="line-mask"><span>Prix des logements,</span></span>
+        <span class="line-mask"><span>région genevoise</span></span>
+      </h2>
+
+      <div class="grid-2 mt-4">
+        <div data-rise>
+          <div class="table-scroll">
+            <table class="data-table">
+              <caption>Villa — tendances observées au 1<sup>er</sup> semestre 2025</caption>
+              <thead>
+                <tr><th scope="col">Villa de</th><th scope="col">800 à 2'200/m</th><th scope="col">2'200 à 5'000/m</th><th scope="col">&gt; 5'000/m</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Demande</th>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Évolution</th>
+                  <td><span class="trend trend--up"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M3 12l9-8M7 4h5v5"/></svg> positif</span></td>
+                  <td><span class="trend trend--up"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M3 12l9-8M7 4h5v5"/></svg> positif</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Offres</th>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Évolution</th>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                  <td><span class="trend trend--flat"><svg viewBox="0 0 16 16" stroke="currentColor"><path d="M2 8h11M10 5l3 3-3 3"/></svg> nul</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="legend">
+            <div><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M10 5l3 3-3 3"/></svg> Changement nul.</div>
+            <div><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12l9-8M7 4h5v5"/></svg> Changement positif, mais moins qu'en période actuelle.</div>
+            <div><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 13l10-10M6 3h7v7"/></svg> Changement positif, plus encore qu'en période actuelle.</div>
+            <div><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 4l9 8M7 12h5V7"/></svg> Changement négatif, mais moins qu'en période actuelle.</div>
+            <div><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 3l10 10M6 13h7V6"/></svg> Changement négatif, plus encore qu'en période actuelle.</div>
+          </div>
+        </div>
+
+        <div class="prose" data-rise style="--d:.12s">
+          <h3>Ce qui influence les évolutions en cours</h3>
+          <ul>
+            <li>Le coût moyen du crédit est redevenu attractif et profitable aux acquéreurs.</li>
+            <li>Le marché reste marqué par la rareté de l'offre caractéristique à Genève et par une demande toujours soutenue, alimentée par la croissance démographique des résidents suisses et par l'immigration, notamment de travailleurs qualifiés.</li>
+            <li>Le développement de nouveaux pôles d'activités (Belle-Terre à Thônex, siège LODH à Bellevue) ainsi que le télétravail, désormais inscrit dans la culture d'entreprise de nombreux employeurs.</li>
+            <li>La révision du Règlement d'application de la loi sur l'énergie (REn), en septembre 2022, commence à influer sur les négociations des prix des villas nécessitant un assainissement énergétique à moyen terme.</li>
+            <li>Les investisseurs intègrent des scénarios plus conservateurs dans les périmètres où subsistent des incertitudes concernant les possibilités de dérogation à la densité, et les redimensionnements ou déclassements à venir.</li>
+            <li>Les restructurations au sein de l'ONU pourraient impacter la population genevoise de fonctionnaires internationaux, avec à terme des incidences sur le marché immobilier.</li>
+          </ul>
+          <p class="note mt-2">Zones villas situées dans le périmètre de nuisances aéroportuaires :
+            les courbes d'exposition au bruit PSIA définies par la Confédération englobent des terrains
+            en zone villas dans des valeurs de bruit supérieures à celles admises pour du logement, ce qui
+            diminue les chances d'obtention d'une autorisation de construire ou impose des mesures
+            coûteuses de protection contre le bruit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRIX DYNAMIQUES ===== -->
+  <section class="section" id="dynamiques">
+    <div class="wrap grid-2">
+      <div>
+        <p class="eyebrow" data-rise>Historique</p>
+        <h2 class="t-xl" data-rise style="--d:.08s">
+          <span class="line-mask"><span>Évolution des prix</span></span>
+          <span class="line-mask"><span>depuis 2001</span></span>
+        </h2>
+        <p class="lead mt-2" data-rise style="--d:.2s">
+          Suivez l'évolution des prix, en francs suisses, pour les terrains en zone villa
+          du canton de Genève et du district de Nyon. Les résultats sont filtrables par
+          commune et par année.
+        </p>
+        <a class="link-rule mt-4" href="https://www.expert-immo.ch/outils/prix-dynamiques" target="_blank" rel="noopener">Ouvrir l'outil dynamique</a>
+      </div>
+
+      <div class="prose" data-rise style="--d:.15s">
+        <h3>Périmètre couvert</h3>
+        <p>Plus de 90 communes et secteurs sont suivis, du centre-ville genevois aux rives du lac,
+           de la campagne genevoise au district de Nyon et jusqu'à la région morgienne.</p>
+        <p class="note">Le présent indicateur est basé sur les expériences et sur l'analyse de
+           transactions récentes. Cette étude est soumise à une palette de courtiers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MÉTHODOLOGIE ===== -->
+  <section class="section section--alt" id="methodologie">
+    <div class="wrap grid-2">
+      <div>
+        <p class="eyebrow" data-rise>Méthodologie</p>
+        <h2 class="t-xl" data-rise style="--d:.08s">
+          <span class="line-mask"><span>Les méthodes</span></span>
+          <span class="line-mask"><span>à disposition</span></span>
+        </h2>
+        <p class="lead mt-2" data-rise style="--d:.2s">
+          Il fut un temps où, en marché immobilier stable, les méthodes dites classiques ont été
+          largement utilisées ; elles ont été remplacées par des analyses plus fines faisant appel
+          à l'électronique.
+        </p>
+        <div class="cta__actions mt-4" data-rise style="--d:.28s">
+          <a class="btn" href="assets/pdf/Chiffrier_DCF.pdf" target="_blank" rel="noopener">Exemple DCF — PDF</a>
+          <a class="btn" href="assets/pdf/ChiffrierDCF.xls">Exemple DCF — Excel</a>
+        </div>
+      </div>
+
+      <div class="acc" data-multi>
+        <div class="acc__item is-open" data-rise>
+          <button class="acc__btn" aria-expanded="true">La méthode par indexation <span class="acc__sign" aria-hidden="true"></span></button>
+          <div class="acc__panel"><div><div class="inner">
+            <p>La méthode de réévaluation de prix ou de valeurs antérieures par des indices
+               (érosion monétaire, pouvoir d'achat, indice du coût de la construction, etc.).</p>
+            <p>Cette méthode est triplement inexacte : l'indice peut être inadapté — par exemple
+               l'indice du coût de la construction, qui repose sur des considérations de coût technique
+               des bâtiments et qui est loin de refléter l'évolution des valeurs vénales ; l'assiette de
+               départ peut être inexacte ou imprécise ; enfin et surtout, le marché immobilier évolue
+               suivant son mouvement propre.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc__item" data-rise>
+          <button class="acc__btn" aria-expanded="false">La méthode intrinsèque <span class="acc__sign" aria-hidden="true"></span></button>
+          <div class="acc__panel"><div><div class="inner">
+            <p>La méthode à partir du coût de reconstruction, corrigé d'abattements pour vétusté et
+               obsolescence, le terrain étant évalué par comparaison.</p>
+            <p>Elle est discutable car les conditions de la technologie des bâtiments évoluent sans
+               cesse : il serait vain et inadapté de reconstruire un immeuble de 1900 en 2000. De plus,
+               les abattements sont toujours subjectifs et source d'erreurs.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc__item" data-rise>
+          <button class="acc__btn" aria-expanded="false">La méthode par capitalisation <span class="acc__sign" aria-hidden="true"></span></button>
+          <div class="acc__panel"><div><div class="inner">
+            <p>Elle consiste à capitaliser le revenu locatif actuel. Elle doit être abandonnée dans sa
+               forme la plus usuelle, qui se base sur le revenu locatif brut. Elle est utilisable en
+               capitalisant le revenu net (charges courantes déduites), pour autant que le revenu futur
+               puisse être considéré comme linéaire. Dans le cas contraire, il lui sera préféré le DCF.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc__item" data-rise>
+          <button class="acc__btn" aria-expanded="false">La méthode DCF <span class="acc__sign" aria-hidden="true"></span></button>
+          <div class="acc__panel"><div><div class="inner">
+            <p>La capitalisation des flux financiers futurs (<em>discounted cash flow</em>) a une valeur
+               universelle : si l'appréciation d'un bien par un utilisateur ou un investisseur résulte de
+               l'intérêt d'un coût apprécié en revenu, le capital représente toujours l'avantage ou
+               l'inconvénient d'un investissement remboursé en revenus dans le temps.</p>
+            <p>Dans les périodes de crise immobilière, la rigueur des analyses s'impose et la méthode de
+               capitalisation prend le pas sur les autres. L'actualisation des flux de revenus permet de
+               tenir compte d'une projection reposant sur l'analyse des possibilités futures de l'immeuble
+               (travaux, coût d'entretien, taxes), même si cette méthode suppose un bon outil informatique
+               et est fragilisée par l'aléa des prévisions.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc__item" data-rise>
+          <button class="acc__btn" aria-expanded="false">La méthode hédoniste <span class="acc__sign" aria-hidden="true"></span></button>
+          <div class="acc__panel"><div><div class="inner">
+            <p>Comparative par éléments. Séduisante dans son principe, elle n'est cependant pas exempte
+               de critiques. Elle consiste à rechercher des termes de comparaison suffisamment nombreux
+               et adaptés au bien à évaluer, en le ramenant à un paramètre au mètre carré.</p>
+            <p>Elle n'est fiable que si le marché présente une certaine stabilité. Si le marché connaît
+               des variations brusques, les références — connues valablement avec au moins six mois de
+               décalage — se dévalorisent et ne sont pas utilisables ; une réflexion de l'expert et une
+               anticipation raisonnée du marché doivent s'y substituer.</p>
+            <p>Cette méthode doit bénéficier d'une vaste base de données électroniques.</p>
+          </div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AUTRES OUTILS ===== -->
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow" data-rise>Également disponibles</p>
+      <div class="cards" data-stagger-group="0.08">
+        <a class="card" href="https://www.expert-immo.ch/outils/references-bibliographiques" target="_blank" rel="noopener" data-rise>
+          <span class="card__tag">Bibliothèque</span>
+          <h3>Références bibliographiques</h3>
+          <p>Notre sélection d'ouvrages traitant de l'immobilier sous l'angle économique, technique ou juridique.</p>
+          <span class="card__foot"><span>Sélection</span><span>Consulter</span></span>
+        </a>
+        <a class="card" href="https://www.expert-immo.ch/outils/conferences" target="_blank" rel="noopener" data-rise>
+          <span class="card__tag">Interventions</span>
+          <h3>Conférences &amp; formations</h3>
+          <p>Cycles ou interventions uniques, adaptés aux profils des participants — BCGE, Crédit Suisse, UBS, APGCI.</p>
+          <span class="card__foot"><span>Sur demande</span><span>Consulter</span></span>
+        </a>
+        <a class="card" href="https://www.expert-immo.ch/outils/indicateurs-semestriels/archives" target="_blank" rel="noopener" data-rise>
+          <span class="card__tag">Archives</span>
+          <h3>Archives des indicateurs</h3>
+          <p>Les éditions précédentes des indicateurs semestriels du prix des logements en région genevoise.</p>
+          <span class="card__foot"><span>Historique</span><span>Consulter</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap cta__inner">
+      <p class="eyebrow" data-rise>Besoin d'une valeur documentée ?</p>
+      <h2 class="t-xl" data-rise style="--d:.08s">
+        <span class="line-mask"><span>Nos indicateurs</span></span>
+        <span class="line-mask"><span>ne remplacent pas</span></span>
+        <span class="line-mask"><span>une expertise</span></span>
+      </h2>
+      <div class="cta__actions" data-rise style="--d:.24s">
+        <a class="btn btn--solid" href="contact.html">Demander une expertise</a>
+        <a class="btn" href="services.html#expertises">Voir la prestation</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo" href="index.html" aria-label="Accueil">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M20 4a16 16 0 1 0 0 32" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M20 11a9 9 0 1 0 0 18" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M20 36a16 16 0 0 0 0-32" fill="none" stroke="#e0a33e" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+          <span class="logo__text">Analyses &amp;<br>Développements<span>Immobiliers Sàrl</span></span>
+        </a>
+        <p>Expertises immobilières et techniques, valorisation, AMO et architecture —
+           canton de Genève, district de Nyon et France voisine.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="identite.html">Identité</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="outils.html">Outils</a></li>
+          <li><a href="publications.html">Publications</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <address>
+          Rue de la Tannerie 4Bis<br>
+          1227 Carouge — Suisse<br>
+          <a href="tel:+41223078800">+41 22 307 88 00</a><br>
+          <a href="mailto:info@expert-immo.ch">info@expert-immo.ch</a>
+        </address>
+      </div>
+      <div>
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="contact.html">Plan d'accès</a></li>
+          <li><a href="assets/pdf/prix2025.pdf" target="_blank" rel="noopener">Prix terrains 2025 (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Analyses &amp; Développements Immobiliers Sàrl — CHE-110.312.016</span>
+      <span>Litiges éventuels : tribunal arbitral de l'USPI Genève, rue de la Rôtisserie 4, CP 3344, 1211 Genève 3</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
