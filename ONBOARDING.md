@@ -24,22 +24,51 @@ contact, mentions légales — plus une page 404.
 
 ---
 
-## 2. Mise en route
+## 2. Première installation (une seule fois)
+
+Ouvre le Terminal (⌘+Espace, tape « Terminal ») et colle ces lignes une par une.
+
+**a. S'identifier auprès de GitHub** — c'est ce qui te permettra de publier :
 
 ```bash
-cd ~/expert-immo-refonte
-python3 -m http.server 8899
+brew install gh && gh auth login
 ```
 
-Puis ouvre **http://localhost:8899** dans le navigateur. C'est une copie locale :
-tout ce que tu modifies s'y voit immédiatement (recharge la page), sans que le
-site en ligne ne bouge.
+Choisis `GitHub.com`, puis `HTTPS`, puis `Login with a web browser`. Une page
+s'ouvre, tu valides avec ton compte GitHub. À faire une seule fois.
 
-Pour arrêter le serveur : `Ctrl+C` dans le terminal.
+*(Si `brew` n'existe pas encore, installe-le d'abord : voir https://brew.sh)*
+
+**b. Récupérer le site sur ton ordinateur :**
+
+```bash
+cd ~
+git clone https://github.com/expert-immo-ch/site-web.git
+cd site-web
+```
+
+Le dossier `~/site-web` contient désormais tout le site.
 
 ---
 
-## 3. Où se trouve quoi
+## 3. Voir le site en local
+
+```bash
+cd ~/site-web
+python3 -m http.server 8899
+```
+
+Puis ouvre **http://localhost:8899** dans le navigateur. C'est une copie privée
+sur ton ordinateur : tout ce que tu modifies s'y voit immédiatement (recharge la
+page), sans que le site en ligne ne bouge.
+
+Pour arrêter le serveur : `Ctrl+C` dans le terminal.
+
+**Prends l'habitude de vérifier ici avant de publier.**
+
+---
+
+## 4. Où se trouve quoi
 
 | Ce que tu veux changer | Fichier |
 |---|---|
@@ -61,7 +90,7 @@ Si tu modifies un lien du menu, pense à le faire dans les 9 fichiers `.html`
 
 ---
 
-## 4. Les modifications courantes
+## 5. Les modifications courantes
 
 ### Mettre à jour la grille des prix annuelle
 C'est la mise à jour principale du site, une fois par an.
@@ -89,24 +118,34 @@ Cherche simplement la phrase dans les fichiers et modifie-la.
 
 ---
 
-## 5. Publier en ligne
+## 6. Publier en ligne
 
 ```bash
+cd ~/site-web
 git add -A
 git commit -m "Décris ta modification"
 git push
 ```
 
 Et c'est tout. Vercel détecte le changement et met le site à jour en une minute
-environ. Pas besoin de compte Vercel ni d'accès à quoi que ce soit d'autre.
+environ. **Pas besoin de compte Vercel** ni d'accès à quoi que ce soit d'autre :
+la publication se déclenche toute seule à partir de GitHub.
 
 Si tu préfères, demande simplement à Claude Code : « publie mes modifications ».
 
-**Vérifie toujours en local avant de publier** (section 2).
+**Vérifie toujours en local avant de publier** (section 3).
+
+### Premier essai conseillé
+
+Pour valider que toute la chaîne fonctionne avant de faire une vraie
+modification : ouvre `index.html`, change un mot dans un paragraphe, vérifie en
+local, publie, et regarde le site en ligne une minute plus tard. Si le
+changement y apparaît, tout est en place. Tu peux ensuite le remettre comme
+avant de la même façon.
 
 ---
 
-## 6. Règles à respecter
+## 7. Règles à respecter
 
 **Ne jamais inventer de contenu.** Tous les textes, chiffres et dates du site
 proviennent du site d'origine ou de documents fournis par le bureau : les
@@ -123,7 +162,7 @@ sans adapter ces deux fichiers, sinon le référencement Google se casse.
 
 ---
 
-## 7. Informations de référence
+## 8. Informations de référence
 
 - **Raison sociale** : ANALYSES ET DEVELOPPEMENTS IMMOBILIERS Sàrl
 - **Adresse** : Rue de la Tannerie 4Bis, 1227 Carouge, Suisse
@@ -133,7 +172,7 @@ sans adapter ces deux fichiers, sinon le référencement Google se casse.
 
 ---
 
-## 8. Ce qui reste à faire
+## 9. Ce qui reste à faire
 
 Points connus, non traités à ce jour :
 
@@ -152,7 +191,7 @@ Points connus, non traités à ce jour :
 
 ---
 
-## 9. Le thème
+## 10. Le thème
 
 Le bureau a retenu le **thème clair** : fond blanc cassé, texte noir, accent
 doré. C'est celui que contient ce dépôt, il n'y a rien à choisir.
