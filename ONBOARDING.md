@@ -150,16 +150,14 @@ Points connus, non traités à ce jour :
 
 ---
 
-## 9. Une variante claire existe
+## 9. Le thème
 
-Un second dossier, `~/expert-immo-refonte-clair`, contient **exactement le même
-site en thème clair**. Seuls trois fichiers diffèrent (la feuille de style et
-deux blocs de style internes) ; toutes les pages sont identiques.
+Le bureau a retenu le **thème clair** : fond blanc cassé, texte noir, accent
+doré. C'est celui que contient ce dépôt, il n'y a rien à choisir.
 
-Aperçus en ligne :
-- Sombre — https://expert-immo-refonte.vercel.app
-- Clair — https://expert-immo-refonte-clair.vercel.app
+Une variante sombre avait été présentée en parallèle lors de la conception. Elle
+n'est plus maintenue et ne fait pas partie de ce dépôt.
 
-Le choix entre les deux n'est pas tranché. **Si les deux versions doivent vivre
-en parallèle durablement, il vaut mieux les fusionner en un seul projet** avec
-un attribut de thème, sinon chaque modification devra être faite deux fois.
+Les couleurs se règlent toutes au même endroit, en haut de
+`assets/css/main.css`, dans le bloc `:root` : fond, texte, traits, couleur
+d'accent. Changer une de ces valeurs se répercute sur l'ensemble du site.

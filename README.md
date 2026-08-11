@@ -1,15 +1,41 @@
-# Refonte — expert-immo.ch
+# Refonte — expert-immo.ch — **variante claire**
 
 Maquette statique (HTML/CSS/JS, aucune dépendance de build) pour
-**Analyses & Développements Immobiliers Sàrl**, en thème noir moderne.
+**Analyses & Développements Immobiliers Sàrl**, en thème clair.
+
+Version jumelle de `~/expert-immo-refonte` (thème sombre, déployée sur
+https://expert-immo-refonte.vercel.app). **Exactement les mêmes sections, la même
+structure et le même contenu** — seul l'habillage change. Ce dossier n'est lié à
+aucun projet Vercel : un `vercel deploy` ici créerait un nouveau projet, sans
+toucher à la prod existante.
 
 ## Lancer
 
 ```bash
-cd ~/expert-immo-refonte
-python3 -m http.server 8899
-# http://localhost:8899
+cd ~/expert-immo-refonte-clair
+python3 -m http.server 8902
+# http://localhost:8902
 ```
+
+## Ce qui diffère de la version sombre
+
+3 fichiers seulement (`assets/css/main.css`, `contact.html`, `realisations.html`) ;
+les 6 autres pages et le JS sont **identiques au bit près**.
+
+- **Palette** : fond blanc cassé chaud `#f5f4f0`, texte `#101113`, accent orange
+  assombri `#a86c0c` (contraste AA sur fond clair — l'orange `#e0a33e` du logo
+  n'était pas lisible en petit texte sur du blanc)
+- **3 tokens sémantiques ajoutés** (`--on-invert`, `--tint`, `--scrim`) : ce sont
+  les seuls points de bascule entre les deux thèmes, toutes les valeurs sombres
+  codées en dur ont été remplacées par ces variables
+- **Images** : les filtres qui assombrissaient (`brightness(0.5→0.9)`) deviennent
+  des filtres qui éclaircissent et désaturent ; les dégradés de légende passent
+  du noir au blanc cassé
+- **Voile du hero** : scrim clair au lieu de sombre, titre en noir
+- **Logos d'associations** : posés sur une pastille blanche (les fonds blancs
+  hétérogènes des JPEG d'origine ressortaient mal en blend sur fond clair)
+- **Plan d'accès** : carte OSM sans inversion
+- **Indicateurs** : vert/rouge des tendances assombris pour rester lisibles
 
 Hébergement : n'importe quel serveur statique (Infomaniak, Netlify, Cloudflare Pages, GitHub Pages).
 

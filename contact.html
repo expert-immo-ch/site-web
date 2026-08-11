@@ -13,14 +13,14 @@
 <script>document.documentElement.classList.add('js');</script>
 <style>
   .map { border:1px solid var(--line-soft); overflow:hidden; }
-  .map iframe { width:100%; height:clamp(280px,42vh,440px); border:0; filter:grayscale(1) invert(0.92) contrast(0.9); }
+  .map iframe { width:100%; height:clamp(280px,42vh,440px); border:0; filter:grayscale(0.65) contrast(0.95); }
   .contacts-list { border-top:1px solid var(--line); }
   .contacts-list li {
     display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;
     gap:1rem; align-items:center; padding-block:1.15rem;
     border-bottom:1px solid var(--line-soft); transition:background .4s;
   }
-  .contacts-list li:hover { background:rgba(244,243,240,.035); }
+  .contacts-list li:hover { background:var(--tint); }
   .contacts-list .n { font-family:var(--ff-display); text-transform:uppercase; font-size:.95rem; }
   .contacts-list .r { font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
   .contacts-list .c { display:flex; gap:1.2rem; font-size:.82rem; }
