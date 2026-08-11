@@ -143,10 +143,12 @@ Points connus, non traités à ce jour :
   pas été récupéré.
 - **L'outil dynamique des prix depuis 2001** (filtres par commune et par année)
   et **la grille commune par commune** n'existent pas dans la nouvelle version.
-- **Aucune mesure d'audience** : l'ancien Google Analytics est arrêté depuis 2023.
+- **Aucune mesure d'audience** : la balise de suivi de l'ancien site n'est plus
+  active. À remettre en place si le bureau le souhaite.
 - **Photos** : les visuels d'origine plafonnent à 940×600 px.
-- **Chloé Flainville** est indiquée « Architecte » sur sa fiche et « Architecte
-  d'intérieur » sur la page CV de l'ancien site — à confirmer avec le bureau.
+- **Intitulés de fonction** : quelques intitulés diffèrent entre les pages de
+  l'ancien site. Ceux retenus ici viennent des fiches individuelles. À faire
+  confirmer par les personnes concernées.
 
 ---
 

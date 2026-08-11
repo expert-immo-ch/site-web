@@ -106,5 +106,5 @@ couleur de texte, donc adapté au thème) ; le PNG d'origine est conservé dans
 - Migrer le corps des 10 articles de publications
 - Ajouter la grille de prix par commune (tableau complet) et l'outil dynamique 2001→2025
 - Photos haute définition si disponibles (les visuels actuels plafonnent à 940×600)
-- Vérifier avec le client les intitulés de fonction (Chloé Flainville est indiquée
-  « Architecte » sur sa fiche et « Architecte d'intérieur » sur la page CV du site actuel)
+- Faire confirmer les intitulés de fonction : certains diffèrent entre les pages de
+  l'ancien site, ceux retenus ici viennent des fiches individuelles
