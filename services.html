@@ -18,11 +18,7 @@
 <header class="header">
   <div class="header__inner">
     <a class="logo" href="index.html" aria-label="Analyses &amp; Développements Immobiliers — accueil">
-      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
-        <path d="M20 4a16 16 0 1 0 0 32" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M20 11a9 9 0 1 0 0 18" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M20 36a16 16 0 0 0 0-32" fill="none" stroke="#e0a33e" stroke-width="3.2" stroke-linecap="round"/>
-      </svg>
+      <img class="logo__mark" src="assets/img/logo-adi.png" alt="" width="140" height="127" decoding="async">
       <span class="logo__text">Analyses &amp;<br>Développements<span>Immobiliers SARL</span></span>
     </a>
     <nav class="nav" aria-label="Navigation principale">
@@ -33,6 +29,7 @@
       <a href="publications.html">Actualité</a>
     </nav>
     <div class="header__cta">
+      <a class="btn btn--pdf" href="assets/pdf/prix2025.pdf" target="_blank" rel="noopener">Prix terrains 2026 (PDF)</a>
       <a class="btn" href="contact.html">Nous contacter</a>
       <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     </div>
@@ -54,6 +51,7 @@
     <span>Rue de la Tannerie 4Bis — 1227 Carouge</span>
     <a href="tel:+41223078800">+41 22 307 88 00</a>
     <a href="mailto:info@expert-immo.ch">info@expert-immo.ch</a>
+    <a class="menu-pdf" href="assets/pdf/prix2025.pdf" target="_blank" rel="noopener">Prix terrains 2026 (PDF)</a>
   </div>
 </div>
 
@@ -64,8 +62,7 @@
       <p class="crumbs"><a href="index.html">Accueil</a> <span>/</span> <span>Prestations</span></p>
       <h1 class="t-hero"><span class="line-mask"><span>Nos prestations</span></span></h1>
       <p class="phero__lead lead" data-rise style="--d:.25s">
-        Un accompagnement complet : expertise &amp; estimation, valorisation,
-        AMO &amp; pilotage, architecture, gestion et analyses de portefeuille immobilier.
+        Un accompagnement complet.
       </p>
     </div>
   </section>
@@ -81,7 +78,6 @@
         </h2>
         <p class="lead mt-2" data-rise style="--d:.2s">
           Analyses &amp; Développements Immobiliers réalise plus de 500 expertises par an.
-          Quatre natures d'expertises : immobilière, technique, pathologique et juridique.
         </p>
         <figure class="stats__media mt-4" data-reveal style="margin:0">
           <img src="assets/img/projets/Ladame_Ladame1.jpg" alt="Immeuble Ladame, Genève">
@@ -91,7 +87,7 @@
 
       <div class="acc" data-multi>
         <div class="acc__item is-open" data-rise>
-          <button class="acc__btn" aria-expanded="true">Expertises immobilières <span class="acc__sign" aria-hidden="true"></span></button>
+          <button class="acc__btn" aria-expanded="true">Expertises de valeur <span class="acc__sign" aria-hidden="true"></span></button>
           <div class="acc__panel"><div><div class="inner">
             <p>C'est une prestation prisée par les créanciers-gagistes qui souhaitent connaître la
                valeur de garantie des biens immobiliers pour lesquels ils vont offrir un prêt,
@@ -106,29 +102,6 @@
               <li>L'établissement d'un rapport.</li>
               <li>Pour les objets de rendement, l'expertise est complétée par une analyse des investissements à réaliser (à court, moyen et long terme) ainsi qu'un tableau des flux financiers (DCF, <em>discounted cash flow</em>) en cas de nécessité.</li>
             </ul>
-          </div></div></div>
-        </div>
-
-        <div class="acc__item" id="techniques" data-rise>
-          <button class="acc__btn" aria-expanded="false">Expertises techniques <span class="acc__sign" aria-hidden="true"></span></button>
-          <div class="acc__panel"><div><div class="inner">
-            <p>Nous intervenons lors de conflits entre un client et son architecte, ou entre un client
-               et une entreprise. Dans ce cas, notre but est de concilier les parties avant que le
-               dossier devienne judiciaire.</p>
-            <p>Nous sommes également appelés, par un juge ou par un particulier, pour déterminer la
-               cause d'un défaut dans une construction — par exemple une isolation de mauvaise qualité
-               ou inadaptée. Les fuites de l'enveloppe du bâtiment sont détectables au moyen d'une
-               caméra thermique, instrument indispensable pour la recherche de fuites d'eau ou d'air.</p>
-            <p>Nous sommes appelés par les tribunaux pour répondre aux questions des juges et des avocats.</p>
-          </div></div></div>
-        </div>
-
-        <div class="acc__item" data-rise>
-          <button class="acc__btn" aria-expanded="false">Expertises pathologiques <span class="acc__sign" aria-hidden="true"></span></button>
-          <div class="acc__panel"><div><div class="inner">
-            <p>Analyse des pathologies du bâtiment : recherche de la cause d'un désordre constaté,
-               qualification du défaut et de ses conséquences sur l'ouvrage. Nos associés sont
-               postgradés EPFL en expertises immobilières — volets juridique, pathologique et économique.</p>
           </div></div></div>
         </div>
 
@@ -163,18 +136,7 @@
       </div>
 
       <div class="prose" data-rise style="--d:.15s">
-        <h3>Puis, après en avoir discuté avec le propriétaire, nous</h3>
-        <ul>
-          <li>déposons la variante sélectionnée devant les services officiels, sous la forme d'une requête en autorisation de construire ;</li>
-          <li>établissons le cahier des charges pour un appel d'offres ;</li>
-          <li>sélectionnons des entreprises et proposons l'une d'elles pour la suite des travaux.</li>
-        </ul>
-        <p class="note mt-2">
-          Les études de valorisation s'accompagnent, lorsque le dossier le demande, d'une étude de
-          faisabilité sur le potentiel d'une ou plusieurs parcelles, d'une étude de quotation du coût
-          des travaux et de la préparation de plans financiers pour l'obtention de crédits bancaires.
-        </p>
-        <h3 class="mt-4">Zone de développement</h3>
+        <h3>Zone de développement</h3>
         <p>Nous sommes familiers des problématiques spécifiques à la zone de développement. Dans ces
            secteurs du canton de Genève soumis au contrôle étatique, nous proposons un accompagnement
            complet ou à la carte, conforme aux directives et pratiques administratives de l'Office
@@ -213,15 +175,6 @@
         <p>Comme il est de coutume pour Analyses &amp; Développements Immobiliers, nous adaptons
            nos prestations aux besoins des clients, étape par étape.</p>
 
-        <h3>Exemples de missions conduites</h3>
-        <ul>
-          <li>AMO conjoint pour une fondation communale et une fondation privée : immeuble de 24 appartements, deux foyers pour jeunes et une partie administrative. Procédures d'adjudication en AIMP (appels d'offres publics selon les procédures internationales). Livraison début 2023.</li>
-          <li>AMO pour une fondation communale : réalisation d'un établissement adapté aux personnes âgées de 40 logements. Choix du groupe des mandataires, projet et exécution en AIMP. Chantier débuté au printemps 2022.</li>
-          <li>AMO pour une fondation communale : réhabilitation énergétique du bâtiment et amélioration du confort des usagers (pensionnaires et personnel). Requête en autorisation en 2022, chantier terminé en 2024.</li>
-          <li>AMO pour la réalisation d'un immeuble en zone de développement.</li>
-        </ul>
-        <p class="note mt-2">Analyses &amp; Développements Immobiliers propose également ses services
-          pour la gouvernance de portefeuille immobilier.</p>
       </div>
     </div>
   </section>
@@ -293,14 +246,10 @@
 
   <section class="section cta">
     <div class="wrap cta__inner">
-      <p class="eyebrow" data-rise>Une question sur un mandat ?</p>
-      <h2 class="t-xl" data-rise style="--d:.08s">
-        <span class="line-mask"><span>Décrivez-nous</span></span>
-        <span class="line-mask"><span>votre situation</span></span>
-      </h2>
-      <div class="cta__actions" data-rise style="--d:.24s">
-        <a class="btn btn--solid" href="contact.html">Demander une expertise</a>
-        <a class="btn" href="tel:+41223078800">+41 22 307 88 00</a>
+      <div class="cta__actions" data-rise>
+        <a class="btn btn--solid" href="contact.html">Nous contacter</a>
+        <a class="btn" href="tel:+41223078800">022 307 88 00</a>
+        <a class="btn" href="mailto:info@expert-immo.ch">info@expert-immo.ch</a>
       </div>
     </div>
   </section>
@@ -310,18 +259,6 @@
 <footer class="footer">
   <div class="wrap">
     <div class="footer__top">
-      <div class="footer__brand">
-        <a class="logo" href="index.html" aria-label="Accueil">
-          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
-            <path d="M20 4a16 16 0 1 0 0 32" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
-            <path d="M20 11a9 9 0 1 0 0 18" fill="none" stroke="#2e9bd6" stroke-width="3.2" stroke-linecap="round"/>
-            <path d="M20 36a16 16 0 0 0 0-32" fill="none" stroke="#e0a33e" stroke-width="3.2" stroke-linecap="round"/>
-          </svg>
-          <span class="logo__text">Analyses &amp;<br>Développements<span>Immobiliers SARL</span></span>
-        </a>
-        <p>Expertises immobilières et techniques, valorisation, AMO et architecture —
-           canton de Genève, district de Nyon et France voisine.</p>
-      </div>
       <div>
         <h4>Navigation</h4>
         <ul>
@@ -346,7 +283,7 @@
         <ul>
           <li><a href="mentions-legales.html">Mentions légales</a></li>
           <li><a href="contact.html">Plan d'accès</a></li>
-          <li><a href="assets/pdf/prix2025.pdf" target="_blank" rel="noopener">Prix terrains 2025 (PDF)</a></li>
+          <li><a href="assets/pdf/prix2025.pdf" target="_blank" rel="noopener">Prix terrains 2026 (PDF)</a></li>
         </ul>
       </div>
     </div>
