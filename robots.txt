@@ -1,4 +1,4 @@
+# Branche d'aperçu — copie de relecture, ne doit pas être indexée.
+# La branche main conserve le robots.txt du vrai site.
 User-agent: *
-Allow: /
-
-Sitemap: https://www.expert-immo.ch/sitemap.xml
+Disallow: /
